@@ -5,7 +5,7 @@
 | 구분 | 내용 |
 |---|---|
 | 실습 일자 | 2026.11.27 |
-| 작성자 | [이름] |
+| 작성자 | [정준하] |
 | 실습 주제 | RAG 및 Tool Calling 기반 AI Agent 구현 |
 | 실습 난이도 | Basic (01_basic) |
 | 개발 환경 | Windows, VS Code, Python, Git Bash |
